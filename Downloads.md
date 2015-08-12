@@ -9,3 +9,5 @@ Version 1.4 : [Here](https://mega.nz/#!WgcRSCbT!hzl4Vi1Wb01NbKD2hNlKum2aT2kDyvmJ
 Version 1.6 : [Here](https://mega.nz/#!21FAQI5a!wTxeKnEbq3jg-sLh9e2iGCL9SIb2v7L_2Okw746Vmn4)
 
 Version 1.8 : [Here](https://mega.nz/#!KxMy3ABZ!w7_vwfa4buRXiXLikBvTF3ybAWH0PuVbni4ziH0T5jw)
+
+Version 2.0 : [Here](https://mega.nz/#!H0kz0JaL!TYMKKD1eI8UbZTN87N_RyZP1HT7UY3V_lbF1Foem73Y)
