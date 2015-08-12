@@ -7,3 +7,5 @@ Version 1.2 : [Here](https://mega.nz/#!v0tjWDoZ!CdsvdUK5sbZuQkl4n-C-xzrKYaxvef-d
 Version 1.4 : [Here](https://mega.nz/#!WgcRSCbT!hzl4Vi1Wb01NbKD2hNlKum2aT2kDyvmJiJ32ynDv0-c)
 
 Version 1.6 : [Here](https://mega.nz/#!21FAQI5a!wTxeKnEbq3jg-sLh9e2iGCL9SIb2v7L_2Okw746Vmn4)
+
+Version 1.8 : [Here](https://mega.nz/#!KxMy3ABZ!w7_vwfa4buRXiXLikBvTF3ybAWH0PuVbni4ziH0T5jw)
