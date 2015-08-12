@@ -11,3 +11,5 @@ Version 1.6 : [Here](https://mega.nz/#!21FAQI5a!wTxeKnEbq3jg-sLh9e2iGCL9SIb2v7L_
 Version 1.8 : [Here](https://mega.nz/#!KxMy3ABZ!w7_vwfa4buRXiXLikBvTF3ybAWH0PuVbni4ziH0T5jw)
 
 Version 2.0 : [Here](https://mega.nz/#!H0kz0JaL!TYMKKD1eI8UbZTN87N_RyZP1HT7UY3V_lbF1Foem73Y)
+
+Version 2.2 : [Here](https://mega.nz/#!vpUEgZba!ZDA_AcuxlafbSj-TZ6YaX7UQ_e9XSqjNidVwo1K38wQ)
