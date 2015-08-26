@@ -19,3 +19,5 @@ Version 2.2 Fix : [Here](https://mega.nz/#!upNngIII!_DJvQwZLLSiAGa9xznBy0DibttiY
 Version 2.4 : [Here](https://mega.nz/#!71UnVB4K!grwnP-Zkd9o8fRxjbVTDDuGZ5zLeUbsFaJ8saIJOuaY)
 
 Version 2.6 : [Here](https://mega.nz/#!3pVmFLgK!1gjcRRSD6F5tJ_4UtbDpSb5slSFp9GCeqrDHH2Q8f6M)
+
+Version 2.8 : [Here](https://mega.nz/#!HxknCYSK!y9zNFGjzfTNabZgT8XbtWH--FGy8NID4k_pnwlGmnmY)
