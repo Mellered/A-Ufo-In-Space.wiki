@@ -1,3 +1,4 @@
-Welcome to A Ufo In Space!
+**Welcome to the A Ufo In Space wiki!** <br> <br>
 
-My Youtube Channel : [Here](https://www.youtube.com/channel/UCFvAgMTY9ITKQWYz8e1bKeA) It's Swedish!!
+<p> My Youtube Channel : [Here](https://www.youtube.com/channel/UCFvAgMTY9ITKQWYz8e1bKeA) It's Swedish!! </p>
+<p> We have a forum [here](http://aufoinspace.proboards.com/). </p>
